@@ -11,20 +11,21 @@ Plannova busca resolver este problema ofreciendo un solo lugar donde el usuario 
 •	Clasificar cada actividad por categoría para encontrarla y organizarla fácilmente.
 2. Análisis de requerimientos
 Funcionales:
-N.º	Funcionalidad	Descripción
-RF1	Visualizar el calendario	Mostrar un calendario donde se vean los días y las actividades registradas.
-RF2	Agregar actividades	Crear una nueva entrada con título, fecha, hora (opcional) y descripción.
-RF3	Clasificar actividades	Asignar una categoría a cada entrada: Tarea, Cumpleaños, Aniversario, Evento importante, Otro.
-RF4	Editar actividades	Modificar los datos de una actividad ya creada.
-RF5	Eliminar actividades	Borrar actividades que ya no se necesiten.
-RF6	Marcar como completada	Indicar que una tarea ya fue realizada.
-RF7	Filtrar y consultar	Ver las actividades de un día específico o filtrarlas por categoría.
-RF8	Guardar la información	Almacenar los datos para que no se pierdan al cerrar la aplicación.
+N.º	Funcionalidad	
+RF1	Visualizar el calendario	-- Mostrar un calendario donde se vean los días y las actividades registradas.
+RF2	Agregar actividades	-- Crear una nueva entrada con título, fecha, hora (opcional) y descripción.
+RF3	Clasificar actividades	-- Asignar una categoría a cada entrada: Tarea, Cumpleaños, Aniversario, Evento importante, Otro.
+RF4	Editar actividades	-- Modificar los datos de una actividad ya creada.
+RF5	Eliminar actividades	-- Borrar actividades que ya no se necesiten.
+RF6	Marcar como completada	-- Indicar que una tarea ya fue realizada.
+RF7	Filtrar y consultar	-- Ver las actividades de un día específico o filtrarlas por categoría.
+RF8	Guardar la información --	Almacenar los datos para que no se pierdan al cerrar la aplicación.
 No funcionales 
-	Facilidad de uso: interfaz sencilla e intuitiva.
-	Rendimiento: respuesta rápida al agregar, buscar o mostrar actividades.
-	Persistencia: los datos deben conservarse entre sesiones.
-	Claridad visual: cada categoría puede identificarse con un color distinto.
+ < Facilidad de uso: interfaz sencilla e intuitiva.
+ < Rendimiento: respuesta rápida al agregar, buscar o mostrar actividades.
+ < Persistencia: los datos deben conservarse entre sesiones.
+ < Claridad visual: cada categoría puede identificarse con un color distinto.
+
 Ejemplo: 
 	
 Tarea	--Entregar el informe
